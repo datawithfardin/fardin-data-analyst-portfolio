@@ -1,0 +1,11 @@
+IMPORTANT: Upload ALL these files together to the ROOT of your GitHub repository:
+index.html
+style.css
+script.js
+fardin-profile.webp
+README.md
+
+Do not upload only index.html. Do not rename fardin-profile.webp.
+The image path in index.html is exactly: fardin-profile.webp
+After committing, open the repository and confirm fardin-profile.webp is visible beside index.html.
+Then go to Settings > Pages and publish from main / (root).
